@@ -1563,6 +1563,81 @@ Check the Split Function (Member in String Class) Output will be a Single Consol
 
             //===========================================================
             #endregion
+            //===========================================================
+            #region Assignment Session04 
+            /*
+             6- Write a program to allow the user to enter a string and print the REVERSE of it.
+             Console.Write("Enter a string: ");
+             string str = Console.ReadLine();
+
+            for (int i = str.Length - 1; i >= 0; i--)
+             {
+              Console.Write(str[i]);
+              }
+             
+             */
+
+
+            /*7- Write a program to allow the user to enter int and print the REVERSED of it.*/
+            //Console.Write("Enter a number: ");
+            //int Number = int.Parse(Console.ReadLine());
+
+            //int Reverse = 0;
+
+            //while (Number != 0)
+            //{
+            //    int Digit = Number % 10;
+
+            //    Reverse = (Reverse * 10) + Digit;
+
+            //    Number = Number / 10;
+            //}
+
+            //Console.WriteLine($"Reversed Number: {Reverse}");
+
+
+
+
+            /*
+             8- Write a program in C# Sharp to find prime numbers within a range of numbers.
+Test Data :
+Input starting number of ranges: 1
+Input ending number of range : 50
+
+Expected Output :
+The prime number between 1 and 50 are :
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47
+
+9- . Write a program in C# Sharp to convert a decimal number into binary without using an array.
+Test Data :
+Enter a number to convert :25
+Expected Output :
+The Binary of 25 is 11001.
+
+             */
+
+
+
+            /*
+             * 
+             * 
+             * 10- Create a program that asks the user to input three points (x1, y1), (x2, y2), and (x3, y3), and determines whether these points lie on a single straight line. 
+             if ((y2 - y1) * (x3 - x2) == (y3 - y2) * (x2 - x1))
+{
+    Console.WriteLine("Points lie on a straight line");
+}
+else
+{
+    Console.WriteLine("Points do not lie on a straight line");
+}
+             */
+
+
+          
+
+
+
+            #endregion
         }
     }
 }
