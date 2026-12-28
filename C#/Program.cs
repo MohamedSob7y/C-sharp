@@ -1096,7 +1096,7 @@ namespace C_
 
             //for (int i = 0; i < Arr.Length; i++)
             //{
-            //    int Count = 0;
+            //    int Czount = 0;
             //    bool Repeated = false;
 
             //    // هل الرقم ظهر قبل كده؟
@@ -1197,7 +1197,37 @@ Cells between the first and the last cell.
              
              */
 
-            //int[] Arr = [5, 3, 2, 1, 5, 7, 5, 3, 7];
+            //Console.Write("Enter Size of Array: ");
+
+            //int n;
+            //bool IsParsed;
+
+            //do
+            //{
+            //    IsParsed = int.TryParse(Console.ReadLine(), out n);
+
+            //    if (!IsParsed || n <= 0)
+            //        Console.Write("Enter a Valid Size: ");
+
+            //} while (!IsParsed || n <= 0);
+
+            //int[] Arr = new int[n];
+
+            //for (int i = 0; i < Arr.Length; i++)
+            //{
+            //    Console.Write($"Enter Element {i + 1}: ");
+
+            //    do
+            //    {
+            //        IsParsed = int.TryParse(Console.ReadLine(), out Arr[i]);
+
+            //        if (!IsParsed)
+            //            Console.Write("Enter a Valid Number: ");
+
+            //    } while (!IsParsed);
+
+
+            //}
             //int Dis = 0;
             //for (int i = 0; i < Arr.Length; i++)
             //{
@@ -1205,19 +1235,16 @@ Cells between the first and the last cell.
             //    {
             //        if (Arr[i] == Arr[j])
             //        {
-
-            //            int NewDis = j - i - 1;
-
-            //            if (NewDis > Dis)
+            //            if (Dis < (j - i - 1))
             //            {
-            //                Dis = NewDis;
+            //                Dis = j - i - 1;
             //            }
 
             //        }
             //    }
-
             //}
             //Console.WriteLine($"Largest Distance is {Dis}");
+
 
 
             #endregion
@@ -1268,7 +1295,7 @@ Cells between the first and the last cell.
             //===========================================================
             #region Assignment Session05 Reverse Word
             /*
-             Given a list of space separated words, reverse the order of the words.
+            9: Given a list of space separated words, reverse the order of the words.
 
 Input: this is a test		Output: test a is this
 Input: all your base		Output: base your all
@@ -1277,8 +1304,6 @@ Note :
 Check the Split Function (Member in String Class) Output will be a Single Console.WriteLine Statement
 
              */
-
-
 
 
             //Console.Write("Enter The String : ");
@@ -1633,7 +1658,7 @@ else
              */
 
 
-          
+
 
 
 
